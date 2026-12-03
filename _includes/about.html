@@ -1,9 +1,7 @@
 <div class="user-details">
   <h1 class="section-title">About me</h1>
-  <p class="intro">{{ site.user_description }}</p>
-  <p class="intro">
-    <a class="project-link wide" href="{{ site.blog_url }}" target="_blank" rel="noopener">Read my blog, Jigyasu</a>
-  </p>
+  {% capture blog_link %}<a href="{{ site.blog_url }}" target="_blank" rel="noopener">Jigyasu</a>.{% endcapture %}
+  <p class="intro">{{ site.user_description | replace: "Jigyasu.", blog_link }}</p>
 </div>
 
 <div id="experience" class="section">

@@ -97,22 +97,23 @@
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 16px;
+  gap: 10px;
 }
 
 .skill-card {
   border: 1px solid #ddd;
-  border-radius: 10px;
-  padding: 14px 18px;
+  border-radius: 8px;
+  padding: 10px 14px;
   h3 {
-    margin: 0 0 6px;
+    margin: 0 0 4px;
     padding: 0;
     font-size: 1.1rem;
     color: $main;
   }
   p {
     margin: 0;
-    font-size: 0.98rem;
+    font-size: 0.95rem;
+    line-height: 1.45;
     color: #444;
   }
 }
@@ -136,4 +137,9 @@
 
 .footer a {
   color: inherit;
+}
+
+.intro a {
+  color: $purple;
+  font-weight: bold;
 }
