@@ -1,10 +1,10 @@
 <div class="user-details">
-  <h1> Featured Projects </h1>
+  <h1 class="section-title">Earlier projects</h1>
 </div>
 <div class="user-projects">
   <div class="images-right">
-    <img alt="mountains" src="{{ "/assets/img/nyt.jpg" | prepend: site.baseurl }}" />
-    <img alt="mountains" src="{{ "/assets/img/nytm.PNG" | prepend: site.baseurl }}" />
+    <img alt="New York taxi trips" src="{{ "/assets/img/nyt.jpg" | prepend: site.baseurl }}" />
+    <img alt="Taxi trip duration results" src="{{ "/assets/img/nytm.PNG" | prepend: site.baseurl }}" />
   </div>
   <div class="contents">
     <h3> New York Taxi Trip Duration: Regression </h3>
@@ -13,14 +13,14 @@
       <li> Machine Learning algorithms: Decision Tree, Elastic Net </li>
       <li> Evaluation Metrics:Root Mean Squared Logarithmic Error(RMSLE)</li>
     </ul>
-    <p>In this project, the dataset that we choose was orig-inally published by the NYC Taxi and Limousine Commis-sion (TLC). The data was sampled and cleaned for the pur-poses of Kaggle playground competition. Based on individ-ual trip attributes, we should predict the duration of each trip in the test set. In this context, we hypothesized that by our machine learning algorithms could be as predictive as the ones in scikit-learn and that we will be able to predict the trip duration with a Root Mean Squared Logarithmic Error (RMSLE) lower than 50% of the competitors.</p>
+    <p>In this project, the dataset that we choose was originally published by the NYC Taxi and Limousine Commission (TLC). The data was sampled and cleaned for the purposes of Kaggle playground competition. Based on individual trip attributes, we should predict the duration of each trip in the test set. In this context, we hypothesized that by our machine learning algorithms could be as predictive as the ones in scikit-learn and that we will be able to predict the trip duration with a Root Mean Squared Logarithmic Error (RMSLE) lower than 50% of the competitors.</p>
     <a class="project-link" href="https://github.com/arodriguezca/ny-taxi_trip-duration">Check it out</a>
   </div>
 </div>
 <div class="user-projects">
   <div class="images-left">
-    <img alt="mountains" src="{{ "/assets/img/FTA.PNG" | prepend: site.baseurl }}" />
-    <img alt="mountains" src="{{ "/assets/img/roc.PNG" | prepend: site.baseurl }}" />
+    <img alt="Tweet analysis" src="{{ "/assets/img/FTA.PNG" | prepend: site.baseurl }}" />
+    <img alt="ROC curves" src="{{ "/assets/img/roc.PNG" | prepend: site.baseurl }}" />
   </div>
   <div class="contents-right">
     <h3> Twitter: Food contextual tweets sentiment analysis</h3>
@@ -29,14 +29,14 @@
       <li> Algorithms: Random Forest, Support Vector Machine, Word embeddings(Word2Vec: CBOW, Skip-Gram, Glove, Doc2Vec) + CNN</li>
       <li> Evaluation Metrics:Accuracy (Deep Neural nets), ROC, AUC values (SVM, Random Forest)</li>
     </ul>
-    <p> the data is collected in the form of json format, that collected data is loaded into dataframes. Apart from the existed columns, I added a new column to the existed dataframe with the tweet content of that corresponding row. Removed the special charactes and mentioned urls (since the url is in random format) with help of regular expression patterns, and transformed the tweet text into alpha numeric sentences. After text formatting, filetered the dataframes into 3 different dataframes (food, borne and exercises) based on their context column attribute of the data. After data cleaning, the I built and trained the classifiers on data to classify the given tweets into borne, food and exercise contextual target classes.</p>
+    <p>The data is collected in the form of json format, that collected data is loaded into dataframes. Apart from the existed columns, I added a new column to the existed dataframe with the tweet content of that corresponding row. Removed the special characters and mentioned urls (since the url is in random format) with help of regular expression patterns, and transformed the tweet text into alpha numeric sentences. After text formatting, filtered the dataframes into 3 different dataframes (food, borne and exercises) based on their context column attribute of the data. After data cleaning, I built and trained the classifiers on data to classify the given tweets into borne, food and exercise contextual target classes.</p>
     <a class="project-link" href="https://github.com/smalgireddy/SharpestMinds-TweetsAnalysis">Check it out</a>
   </div>
 </div>
 <div class="user-projects">
   <div class="images-right">
-    <img alt="mountains" src="{{ "/assets/img/aso.jpg" | prepend: site.baseurl }}" />
-    <img alt="mountains" src="{{ "/assets/img/amo.PNG" | prepend: site.baseurl }}" />
+    <img alt="Animal shelter" src="{{ "/assets/img/aso.jpg" | prepend: site.baseurl }}" />
+    <img alt="Animal shelter outcomes" src="{{ "/assets/img/amo.PNG" | prepend: site.baseurl }}" />
   </div>
   <div class="contents">
     <h3> Animal Shelter Outcomes: Classification </h3>
@@ -51,16 +51,16 @@
 </div>
 <div class="user-projects">
   <div class="images-left">
-    <img alt="mountains" src="{{ "/assets/img/doom.png" | prepend: site.baseurl }}" />
-    <img alt="mountains" src="{{ "/assets/img/qlc.PNG" | prepend: site.baseurl }}" />
+    <img alt="Doom game screen" src="{{ "/assets/img/doom.png" | prepend: site.baseurl }}" />
+    <img alt="Q-learning results" src="{{ "/assets/img/qlc.PNG" | prepend: site.baseurl }}" />
   </div>
   <div class="contents-right">
-    <h3> Playing Doom with Reinforcement Learning and Linear Feature Repre-sentations </h3>
+    <h3> Playing Doom with Reinforcement Learning and Linear Feature Representations </h3>
     <ul>
       <li> Python, OpenCV, Reinforcement Learning: SARSA, Q-Learning</li>
       <li> Evaluation Metrics: Average reward on episode</li>
     </ul>
-    <p>In this Project, our agent is in a closed room and has to battle against several demons that can be classified in two types: demons throwing fire balls (they only move to the sides), and short-distance attack demons that slowly approach to our agent. Both of them respawn. The specific characteristics of the game are as follow. The objective on each episode is to kill as many monsters. For every monster killed, 1 point is received, and for every time our agent is killed, one point is subtracted. There are three possible actions for our agent: turn left, turn right and shoot. To complete the goal proposed in the simulator, the agent needs to reach 15 as the best 100-episode average reward. To get 15 points in one episode our agent either has to kill 16 monsters before being killed, or kill 15 monsters without being killed. In this work, we create a machine learning agent that play Doom Defend Line, which is a scenario from the classic game Doom. We hypothesize that by using two different RL methods separately we can create an agent that is competi-tive enough to score 15 points in average through 100 con-secutive episodes which is the goal proposed in the simula-tor website.</p>
+    <p>In this Project, our agent is in a closed room and has to battle against several demons that can be classified in two types: demons throwing fire balls (they only move to the sides), and short-distance attack demons that slowly approach to our agent. Both of them respawn. The specific characteristics of the game are as follow. The objective on each episode is to kill as many monsters. For every monster killed, 1 point is received, and for every time our agent is killed, one point is subtracted. There are three possible actions for our agent: turn left, turn right and shoot. To complete the goal proposed in the simulator, the agent needs to reach 15 as the best 100-episode average reward. To get 15 points in one episode our agent either has to kill 16 monsters before being killed, or kill 15 monsters without being killed. In this work, we create a machine learning agent that play Doom Defend Line, which is a scenario from the classic game Doom. We hypothesize that by using two different RL methods separately we can create an agent that is competitive enough to score 15 points in average through 100 consecutive episodes which is the goal proposed in the simulator website.</p>
     <a class="project-link" href="https://github.com/smalgireddy/Doom-Reinforcement-Learning">Check it out</a>
   </div>
 </div>

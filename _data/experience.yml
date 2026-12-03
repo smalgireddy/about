@@ -1,0 +1,51 @@
+# Newest first. Edit this file to update the Experience section.
+- title: Staff Machine Learning Engineer
+  company: Paylocity
+  when: May 2024 – Present
+  points:
+    - Architected and launched the company's shared agentic AI platform (LangGraph, LangChain, Microsoft Agent Framework, AG-UI), which hosts production agents for multiple teams.
+    - Built an internal MCP server on AWS Bedrock AgentCore, giving every team one standard path for tool onboarding, function calling and telemetry.
+    - Built enterprise RAG on OpenSearch with hybrid keyword and vector retrieval, and partnered with Snowflake to ship customer-facing text-to-SQL on Cortex Agents and Cortex Analyst.
+    - Designed a multi-tenant LLM routing service with per-project error-rate and latency SLAs, where live Datadog metrics trigger model failover.
+    - Built the backend Data Science deploys on (Databricks Unity Catalog and Delta Lake, REST APIs on AWS, provisioned with Pulumi) and set the quarterly AI/ML roadmap with product and engineering leads.
+
+- title: Senior Data Scientist
+  company: Paylocity
+  when: Feb 2022 – May 2024
+  points:
+    - Led the Retention Risk migration to AWS, retrained PySpark/LightGBM models and surfaced churn drivers with SHAP.
+    - Built and deployed a payroll anomaly classifier that flags fraudulent deductions early in the payroll cycle.
+    - Wrote reusable Pulumi modules and Airflow (MWAA) operators that standardized Databricks/Spark deployments and cut migration and inference costs.
+
+- title: Lead Computer Scientist
+  company: Baker Hughes
+  when: May 2020 – Feb 2022
+  points:
+    - Architected an end-to-end deep learning pipeline for automated defect recognition on 2D/3D CT scans of automotive castings.
+    - Adapted detection and segmentation models (Detectron2, MMDetection) with custom backbones and losses, and DINO/SimCLR self-supervised pretraining.
+    - Deployed models to customer environments with TorchServe and Docker on GCP; built Transformer, GAN and autoencoder models for magnetic flux leakage signals.
+
+- title: Data Scientist
+  company: Paycom
+  when: Nov 2018 – May 2020
+  points:
+    - Built an employee retention model on Spark and Kubernetes and presented the findings to HR leadership.
+    - Fine-tuned Transformer models on internal content for client payroll Q&A, and built a BM25 search service for product feedback.
+
+- title: Data Scientist
+  company: Thoughttrace
+  when: Jun 2018 – Nov 2018
+  points:
+    - "\"More like this\" clause retrieval over oil and gas leases, and LSTM/FastText classifiers for contract provision tagging."
+
+- title: Graduate Research Assistant
+  company: University of Oklahoma
+  when: Aug 2016 – Jun 2018
+  points:
+    - Text classification and topic modeling on FAA air traffic controller data; real-time eye-tracking analytics.
+
+- title: Software Developer
+  company: Cognizant Technology Solutions
+  when: Oct 2012 – Aug 2016
+  points:
+    - PySpark ETL, Spark ML churn models, and Java Spring Boot / JAX-RS REST services.

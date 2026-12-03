@@ -31,3 +31,109 @@
   text-align: center;
   margin: 5px auto;
 }
+// ---- sections added in 2026: about, experience, skills, education
+.section {
+  margin: 30px auto 50px;
+}
+
+.section-title {
+  text-align: center;
+  margin: 30px 0 20px;
+  padding-top: 20px;
+  font-size: 2.2rem;
+}
+
+.intro {
+  text-align: left;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.project-link.wide {
+  width: auto;
+  display: inline-block;
+  padding: 6px 16px;
+}
+
+.job {
+  border-left: 3px solid $purple;
+  padding: 2px 0 2px 18px;
+  margin: 26px 0;
+  h3 {
+    margin: 0;
+    padding: 0;
+    font-size: 1.25rem;
+    color: $main;
+  }
+  .company {
+    color: $purple;
+    font-weight: normal;
+  }
+  ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+  }
+  li {
+    font-size: 1rem;
+    color: #444;
+    margin: 4px 0;
+  }
+}
+
+.job-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+.when {
+  color: #888;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.skill-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px 18px;
+  h3 {
+    margin: 0 0 6px;
+    padding: 0;
+    font-size: 1.1rem;
+    color: $main;
+  }
+  p {
+    margin: 0;
+    font-size: 0.98rem;
+    color: #444;
+  }
+}
+
+.edu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  .edu-what {
+    color: $main;
+    font-weight: bold;
+  }
+  .edu-where {
+    color: #555;
+    flex: 1;
+  }
+}
+
+.footer a {
+  color: inherit;
+}

@@ -120,3 +120,13 @@
       }
   }
 }
+
+// smaller, lighter subtitle so the title line does not wrap into three lines
+.header .site-description {
+  font-size: 18px;
+  font-weight: normal;
+  margin-top: 16px;
+  @media only screen and (min-width:$cut){
+    font-size: 26px;
+  }
+}

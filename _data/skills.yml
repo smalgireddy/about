@@ -1,0 +1,11 @@
+# Edit this file to update the Skills section.
+- group: GenAI & Agents
+  items: LangGraph, LangChain, Microsoft Agent Framework, AWS Bedrock AgentCore, MCP, AG-UI, RAG, hybrid search, Snowflake Cortex, LLM evals and routing
+- group: ML & Deep Learning
+  items: PyTorch, TensorFlow, Hugging Face Transformers, scikit-learn, LightGBM, Spark ML, Detectron2, MMDetection, SHAP
+- group: Data
+  items: Databricks (Unity Catalog, Delta Lake), Spark/PySpark, Snowflake, OpenSearch, Elasticsearch, Neo4j, SQL
+- group: Cloud & MLOps
+  items: AWS (EKS, ECS, Lambda, API Gateway, Glue, MWAA, S3), GCP, Azure, Pulumi, Docker, Kubernetes, Airflow, TorchServe, Datadog
+- group: Languages
+  items: Python, SQL, Java, C++, R
